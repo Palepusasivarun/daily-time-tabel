@@ -1,0 +1,42 @@
+/* Design tokens: change these to re-skin the whole app. */
+:root {
+  --bg: #e4e8ef;
+  --ink: #2e3a4d;
+  --ink-2: #66728a;
+  --accent: #4f7cac;
+  --accent-ink: #ffffff;
+  --ok: #3b9a88;
+  --warn: #c0861f;
+  --danger: #c4576a;
+
+  --sh-l: #ffffff;
+  --sh-d: #bcc4d2;
+
+  --r-lg: 26px;
+  --r-md: 18px;
+  --r-sm: 12px;
+
+  --font: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  /* shadow recipes (distance, blur) */
+  --raised: 8px 8px 18px var(--sh-d), -8px -8px 18px var(--sh-l);
+  --raised-sm: 5px 5px 10px var(--sh-d), -5px -5px 10px var(--sh-l);
+  --inset: inset 6px 6px 12px var(--sh-d), inset -6px -6px 12px var(--sh-l);
+  --inset-sm: inset 3px 3px 6px var(--sh-d), inset -3px -3px 6px var(--sh-l);
+
+  --side-w: 264px;
+  --gap: 22px;
+}
+
+[data-theme="dark"] {
+  --bg: #272c38;
+  --ink: #e7ebf3;
+  --ink-2: #98a3b8;
+  --accent: #7aa7d6;
+  --accent-ink: #14202e;
+  --ok: #5cc2ae;
+  --warn: #e0a947;
+  --danger: #e27a8c;
+  --sh-l: #323948;
+  --sh-d: #1b1f28;
+}
